@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:58:26.536Z",
+  "updatedAt": "2026-12-05T14:24:15.459Z",
   "plugins": [
     {
       "scope": "dune",
@@ -22,13 +22,13 @@
       "name": "plugin-api",
       "displayName": "@dune/plugin-api",
       "description": "Type contract for Dune CMS plugins",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "tags": [],
       "demoUrl": null,
       "screenshotUrl": null,
       "downloadUrl": null,
       "sha256": null,
-      "jsrInstall": "jsr:@dune/plugin-api@^2.1.0",
+      "jsrInstall": "jsr:@dune/plugin-api@^2.2.0",
       "jsrUrl": "https://jsr.io/@dune/plugin-api",
       "githubUrl": "https://github.com/duneorg/plugin-api",
       "source": "first-party"
@@ -38,13 +38,13 @@
       "name": "plugin-inline-edit",
       "displayName": "@dune/plugin-inline-edit",
       "description": "Plug-in providing inline content editing for Dune CMS https://jsr.io/@dune/core (dune-plugin)",
-      "version": "3.2.1",
+      "version": "3.4.0",
       "tags": [],
       "demoUrl": null,
       "screenshotUrl": null,
       "downloadUrl": null,
       "sha256": null,
-      "jsrInstall": "jsr:@dune/plugin-inline-edit@^3.2.1",
+      "jsrInstall": "jsr:@dune/plugin-inline-edit@^3.4.0",
       "jsrUrl": "https://jsr.io/@dune/plugin-inline-edit",
       "githubUrl": "https://github.com/duneorg/plugin-inline-edit",
       "source": "first-party"
